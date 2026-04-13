@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance Automotive | Marques</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="search.css">
+</head>
+<body>
+
+    <!-- Minimal Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ELEGANCE</a>
+            <ul class="nav-links">
+                <li><a href="index.html#hero">The Vision</a></li>
+                <li><a href="index.html#heritage">Heritage</a></li>
+                <li><a href="brand-search.html">Marques</a></li>
+                <li><a href="index.html#contact">Inquiries</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header reveal">
+        <div class="container text-center">
+            <p class="subtitle">Curated Offerings</p>
+            <h1 class="page-title">The Master <br><em>Marques</em>.</h1>
+        </div>
+    </section>
+
+    <!-- Brand Selection -->
+    <section class="brand-filter container reveal delay-1">
+        <div class="brands-grid" id="brandsGrid">
+            <!-- JS populated logic -->
+        </div>
+    </section>
+
+    <!-- Filtered Results -->
+    <section class="collection" id="brandResults" style="display: none; padding-top: 5rem;">
+        <div class="container">
+            <div class="collection-header reveal active">
+                <p class="subtitle">Search Archive</p>
+                <h2 class="section-title"><span id="resultBrandTitle">Brand</span> Registry</h2>
+            </div>
+            
+            <div class="collection-grid" id="brandCarsGrid">
+                <!-- JS Populates -->
+            </div>
+            
+            <div id="noBrandResults" class="no-results hidden">
+                <p>We currently have no examples of this marque in our active archive.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">ELEGANCE</a>
+                <p class="footer-tagline">Preserving the golden age of motoring.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Showroom</a>
+                <a href="#">Restoration Services</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Elegance Automotive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="data.js"></script>
+    <script src="search.js"></script>
+</body>
+</html>

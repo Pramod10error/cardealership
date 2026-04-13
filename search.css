@@ -1,0 +1,85 @@
+/* --- Elegant Brand Search CSS --- */
+
+.page-header {
+    padding: 12rem 0 4rem;
+    background: var(--clr-bg);
+}
+
+.page-title {
+    margin-bottom: 2rem;
+}
+
+.brand-filter {
+    padding-bottom: 6rem;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+.brands-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.brand-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 160px;
+    border: 1px solid rgba(0,0,0,0.08);
+    background: transparent;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.brand-card i {
+    font-size: 2.5rem;
+    color: var(--clr-text);
+    margin-bottom: 1rem;
+    opacity: 0.5;
+    transition: var(--transition-fast);
+}
+
+.brand-card h3 {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: 0.5;
+    transition: var(--transition-fast);
+}
+
+.brand-card:hover {
+    border-color: var(--clr-accent);
+}
+
+.brand-card:hover i, .brand-card:hover h3 {
+    opacity: 1;
+    color: var(--clr-text);
+}
+
+.brand-card.active {
+    border-color: var(--clr-text);
+    background: var(--clr-text);
+}
+
+.brand-card.active i, .brand-card.active h3 {
+    color: var(--clr-bg);
+    opacity: 1;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.no-results {
+    text-align: center;
+    padding: 5rem 0;
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--clr-accent);
+    width: 100%;
+    grid-column: 1 / -1;
+}

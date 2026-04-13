@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Archive | Elegance</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="car.css">
+</head>
+<body>
+    
+    <!-- Minimal Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ELEGANCE</a>
+            <ul class="nav-links">
+                <li><a href="index.html#hero">The Vision</a></li>
+                <li><a href="index.html#heritage">Heritage</a></li>
+                <li><a href="brand-search.html">Marques</a></li>
+                <li><a href="index.html#contact">Inquiries</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="vehicle-view">
+        <div class="vehicle-hero">
+            <img src="" id="carHeroImage" alt="Vehicle Image" class="parallax">
+        </div>
+        
+        <div class="container vehicle-content">
+            <div class="vehicle-header reveal delay-1">
+                <p class="subtitle" id="carYearMake">Year Make</p>
+                <h1 class="vehicle-title" id="carModel">Model Name</h1>
+                <p class="vehicle-price" id="carPrice">$Price</p>
+            </div>
+            
+            <div class="vehicle-specs reveal">
+                <div class="spec-line"><span>Horsepower</span> <h3 id="carHp">0</h3></div>
+                <div class="spec-line"><span>0-60 mph</span> <h3 id="carAccel">0.0s</h3></div>
+                <div class="spec-line"><span>Top Speed</span> <h3 id="carTopSpeed">0 mph</h3></div>
+            </div>
+            
+            <div class="vehicle-story reveal">
+                <h2>The Provenance</h2>
+                <div class="story-text">
+                    <p id="carDesc">Description here</p>
+                </div>
+                
+                <div class="action-area">
+                    <a href="index.html#contact" class="btn-classic" id="inquireBtn">Inquire About This Example</a>
+                    <a href="brand-search.html" class="link-animate back-link">Back to Archive</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">ELEGANCE</a>
+                <p class="footer-tagline">Preserving the golden age of motoring.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Showroom</a>
+                <a href="#">Restoration Services</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Elegance Automotive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="data.js"></script>
+    <script src="car.js"></script>
+</body>
+</html>

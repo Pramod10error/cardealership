@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance Automotive | Timeless Classics</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Minimal Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">ELEGANCE</a>
+            <ul class="nav-links">
+                <li><a href="#hero">The Vision</a></li>
+                <li><a href="#heritage">Heritage</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#contact">Inquiries</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cinematic Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80" alt="Classic Porsche 911" class="hero-image parallax">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="subtitle fade-up">Established 1954</p>
+            <h1 class="fade-up delay-1">The Art of <br><em>Automotive</em>.</h1>
+            <a href="#collection" class="btn-classic fade-up delay-2">View Curated Collection</a>
+        </div>
+        <div class="scroll-indicator fade-up delay-3">
+            <span class="line"></span>
+            <span>Discover</span>
+        </div>
+    </section>
+
+    <!-- The Heritage -->
+    <section class="heritage" id="heritage">
+        <div class="container grid-2">
+            <div class="heritage-text reveal">
+                <h2 class="section-title">A Legacy of <br>Uncompromising Craftsmanship.</h2>
+                <p>For decades, Elegance Automotive has sourced, restored, and preserved the finest motorcars in history. We treat automobiles not as mere transportation, but as rolling sculptures—pinnacles of engineering and human artistry.</p>
+                <p>Every vehicle in our collection has a story, a provenance, and a soul.</p>
+                <a href="#contact" class="link-animate">Speak with a Curator</a>
+            </div>
+            <div class="heritage-image reveal right">
+                <img src="https://images.unsplash.com/photo-1600706432502-77a0e2e327fd?auto=format&fit=crop&q=80" alt="Vintage Steering Wheel">
+            </div>
+        </div>
+    </section>
+
+    <!-- The Collection Section (Asymmetrical layout) -->
+    <section class="collection" id="collection">
+        <div class="container">
+            <div class="collection-header reveal">
+                <p class="subtitle">Current Inventory</p>
+                <h2 class="section-title">The Masterpieces</h2>
+            </div>
+
+            <div class="collection-grid">
+                <!-- Car 1 -->
+                <article class="car-item reveal">
+                    <div class="car-image-wrapper aspect-landscape">
+                        <img src="https://images.unsplash.com/photo-1566367576585-051287dc0ad2?auto=format&fit=crop&q=80" alt="Classic Aston Martin">
+                    </div>
+                    <div class="car-meta">
+                        <span class="car-year">1964</span>
+                        <h3>Aston Martin DB5</h3>
+                        <p class="car-price">Price Upon Request</p>
+                        <a href="car.html?id=1" class="link-animate">Explore History</a>
+                    </div>
+                </article>
+
+                <!-- Car 2 (Offset) -->
+                <article class="car-item offset-down reveal">
+                    <div class="car-image-wrapper aspect-portrait">
+                        <img src="https://images.unsplash.com/photo-1611821064430-0d40221e4c9c?auto=format&fit=crop&q=80" alt="Classic Jaguar E-Type">
+                    </div>
+                    <div class="car-meta">
+                        <span class="car-year">1961</span>
+                        <h3>Jaguar E-Type Series 1</h3>
+                        <p class="car-price">$285,000</p>
+                        <a href="car.html?id=2" class="link-animate">Explore History</a>
+                    </div>
+                </article>
+
+                <!-- Car 3 -->
+                <article class="car-item reveal">
+                    <div class="car-image-wrapper aspect-landscape">
+                        <img src="https://images.unsplash.com/photo-1584345604476-8cb5e3534b34?auto=format&fit=crop&q=80" alt="Classic Porsche 356">
+                    </div>
+                    <div class="car-meta">
+                        <span class="car-year">1956</span>
+                        <h3>Porsche 356A Speedster</h3>
+                        <p class="car-price">$410,000</p>
+                        <a href="car.html?id=3" class="link-animate">Explore History</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="collection-footer reveal text-center">
+                 <a href="brand-search.html" class="btn-classic">View All Marques</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Inquiry -->
+    <section class="contact-section" id="contact">
+        <div class="container reveal">
+            <div class="contact-box">
+                <h2 class="section-title">Private Inquiries</h2>
+                <p>Our curators are available by appointment only. Submit an inquiry to discuss our collection or consign your esteemed vehicle.</p>
+                <form id="inquiryForm" class="elegant-form">
+                    <div class="input-line">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-line">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-line">
+                        <textarea rows="1" placeholder="Particulars of Interest..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-classic">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">ELEGANCE</a>
+                <p class="footer-tagline">Preserving the golden age of motoring.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Showroom</a>
+                <a href="#">Restoration Services</a>
+                <a href="#">Concours</a>
+            </div>
+            <div class="footer-social">
+                <a href="#">Instagram</a>
+                <a href="#">Journal</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Elegance Automotive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
